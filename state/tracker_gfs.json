@@ -45083,8 +45083,8 @@
  },
  "last_cycle": "2026-12-21T00:00Z",
  "last_run": {
-  "at": "2026-12-21T08:54Z",
-  "status": "ok"
+  "at": "2026-12-21T18:57Z",
+  "status": "waiting"
  },
  "model": "gfs",
  "stops": [
